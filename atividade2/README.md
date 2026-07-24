@@ -28,16 +28,19 @@ Bash
 ├── index.html # Estrutura das seções e blocos da matriz
 ├── style.css # Regras de layout, posicionamento e alinhamento
 └── script.js # Manipulação de cores e elementos do DOM
-🛠️ Como Executar o Projeto
-Clone este repositório:
+## 🛠️ Como Executar o Projeto
 
-Bash
-git clone https://github.com/seu-usuario/administrador-do-tempo-trybe.git
-Navegue até a pasta do projeto:
+ Clone este repositório:
+   ```bash
+   git clone [https://github.com/SimaraSantos/tela-administrador-tempo-trybe.git](https://github.com/SimaraSantos/tela-administrador-tempo-trybe.git)
 
-Bash
-cd dom-html-javascript
-Abra o arquivo index.html em qualquer navegador ou utilize a extensão Live Server no VS Code.
+Acesse a pasta do projeto:
+cd tela-administrador-tempo-trybe
 
+Mude para a branch do projeto:
+git checkout tela-administrador-tempo-trybe
+
+
+Abra o arquivo index.html no seu navegador ou via extensão Live Server no VS Code.
 👤 Autor
 Desenvolvido por Simara Santos Silva durante o módulo de Fundamentos da Trybe
