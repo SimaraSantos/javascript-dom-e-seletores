@@ -1,0 +1,56 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f3f3f3;
+  font-family: sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+#header-container {
+  text-align: center;
+  padding: 15px;
+  color: white;
+}
+
+/* Organiza o painel central com 2 colunas lado a lado */
+.main-container {
+  display: flex;
+  justify-content: center;
+  gap: 5px; /* Espacinho entre a coluna esquerda e a direita */
+  width: 600px;
+  margin: 40px auto;
+  flex-grow: 1;
+}
+
+.emergency-tasks,
+.no-emergency-tasks {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+}
+
+.emergency-tasks div,
+.no-emergency-tasks div {
+  height: 180px; /* Garante a altura das caixas rosa e amarela */
+  margin-bottom: 5px;
+}
+
+/* Estilização dos títulos h3 dentro das caixas */
+h3 {
+  padding: 10px;
+  text-align: center;
+  color: white;
+  font-size: 0.9rem;
+}
+
+#footer-container {
+  text-align: center;
+  padding: 15px;
+  color: white;
+}
