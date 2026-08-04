@@ -1,4 +1,4 @@
-⏳ Administrador do Tempo da Trybe
+⏳ Administrador do Tempo da Tybe
 Projeto desenvolvido para exercitar a manipulação do DOM (Document Object Model) em JavaScript, estilização dinâmica e estruturação de layouts HTML/CSS.
 
 A aplicação exibe a Matriz de Eisenhower (Urgente vs. Importante), permitindo visualizar a priorização de tarefas em um painel estilizado.
@@ -35,12 +35,12 @@ Bash
    git clone [https://github.com/SimaraSantos/tela-administrador-tempo-trybe.git](https://github.com/SimaraSantos/tela-administrador-tempo-trybe.git)
 
 Acesse a pasta do projeto:
-cd tela-administrador-tempo-trybe
+cd tela-administrador-tempo-tybe
 
 Mude para a branch do projeto:
-git checkout tela-administrador-tempo-trybe
+git checkout tela-administrador-tempo-tybe
 
 
 Abra o arquivo index.html no seu navegador ou via extensão Live Server no VS Code.
 👤 Autor
-Desenvolvido por Simara Santos Silva durante o módulo de Fundamentos da Trybe
+Desenvolvido por Simara Santos Silva durante o módulo de Fundamentos da Tybe
